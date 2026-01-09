@@ -1,0 +1,247 @@
+{
+  "heading": "G6_Word Problems On Division",
+  "topics": [
+    {
+        "heading": "Word Problems On Division",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "A factory needs to complete 480 rotations. One motor can handle 60 rotations before being replaced. How many motors are needed?"
+    ],
+    "options": [
+      { "text": "10" },
+      { "text": "8" },
+      { "text": "12" },
+      { "text": "6" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "A stadium has 180 seats arranged equally in 12 rows.<br>How many seats are in each row?**"
+    ],
+    "options": [
+      { "text": "10" },
+      { "text": "15" },
+      { "text": "18" },
+      { "text": "20" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "A copier prints 6 pages per minute. A manual has 60 pages, and 12 copies need to be printed.<br>How many minutes will it take to print all the manuals?**"
+    ],
+    "options": [
+      { "text": "120" },
+      { "text": "150" },
+      { "text": "160" },
+      { "text": "180" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "$180 is spent on new books each year at the school library. How much is spent per month?"
+    ],
+    "options": [
+      { "text": "$12" },
+      { "text": "$14" },
+      { "text": "$15" },
+      { "text": "$13" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "A librarian has 104 bookmarks to share equally with 7 students. She wants to know how many each student will receive."
+    ],
+    "options": [
+      { "text": "13 each" },
+      { "text": "14 each" },
+      { "text": "15 each" },
+      { "text": "12 each" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "A drawer can fit 7 socks. Nora has 33 socks.<br>How many more socks does she need to fill all the drawers without any leftover?"
+    ],
+    "options": [
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "5" },
+      { "text": "6" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "David wants to build model rockets. Each rocket uses 65 pieces. David has 280 pieces. How many complete rockets can he make?"
+    ],
+    "options": [
+      { "text": "3" },
+      { "text": "4" },
+      { "text": "5" },
+      { "text": "6" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "A teacher has 88 markers. She packs 12 markers in each pouch.<br>How many complete pouches can she make, and how many markers are left out?"
+    ],
+    "options": [
+      { "text": "6 pouches, 8 markers" },
+      { "text": "7 pouches, 4 markers" },
+      { "text": "7 pouches, 6 markers" },
+      { "text": "6 pouches, 6 markers" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Leo had 31 apples and shared them with 4 friends. Then he gave 23 apples to 3 other friends.<br>He asks: Did each group of friends get the same number of apples, and were the leftovers the same?"
+    ],
+    "options": [
+      { "text": "both groups got the same and had the same leftovers" },
+      { "text": "they got the same number but had different leftovers" },
+      { "text": "they had different numbers and different leftovers" },
+      { "text": "they had different leftovers but the same number of apples each" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Mia painted 34 mugs and packed them in boxes of 5. The next day she painted 30 more mugs and packed them in boxes of 6.<br>She wonders: Did both sets of boxes hold the same number of mugs with no leftovers?"
+    ],
+    "options": [
+      { "text": "same number per box, no mugs left" },
+      { "text": "same number per box but leftover mugs" },
+      { "text": "different number per box and  one had leftovers, the other didn’t" },
+      { "text": "both had leftovers but same count per box" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "A baker has 50 cookies. She puts 9 cookies on each tray.<br>How many full trays can she make, and how many cookies are left?"
+    ],
+    "options": [
+      { "text": "5 trays, 5 cookies left" },
+      { "text": "6 trays, 4 cookies left" },
+      { "text": "4 trays, 6 cookies left" },
+      { "text": "5 trays, 6 cookies left" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "A tank holds 342.4 liters of water. It is emptied using buckets that remove 8 liters each time.<br>How many bucketfuls are needed?"
+    ],
+    "options": [
+      { "text": "40.28" },
+      { "text": "42.08" },
+      { "text": "42.8" },
+      { "text": "48.2" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "A chef uses 43.2 grams of icing to decorate 16 cupcakes equally.<br>How much icing is used per cupcake?"
+    ],
+    "options": [
+      { "text": "2.7 g" },
+      { "text": "0.27 g" },
+      { "text": "3.2 g" },
+      { "text": "1.9 g" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "A paint machine filled 315.54 liters of paint during the day. The paint is stored in cans of 18 liters each.<br>How many cans are completely filled?"
+    ],
+    "options": [
+      { "text": "16" },
+      { "text": "17" },
+      { "text": "18" },
+      { "text": "19" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "A ribbon roll contains 92.7 meters of ribbon. A shopkeeper cuts pieces of 7 meters each.<br>How many full pieces can be made?"
+    ],
+    "options": [
+      { "text": "13" },
+      { "text": "14" },
+      { "text": "15" },
+      { "text": "12" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "A librarian packs 14 books in one box. She has 155 books.<br>How many boxes does she need?<br><b>Answer:</b> ______ boxes"
+    ],
+    "input": [""],
+    "answer": ["12"]
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "A boat can take 18 villagers in one trip. There are 94 villagers to be taken across the river.<br>How many boat trips are required?<br><b>Answer:</b> ______ trips"
+    ],
+    "input": [""],
+    "answer": ["6"]
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "A teacher puts 40 worksheets in one packet. If she has 327 worksheets, how many packets does she need?<br><b>Answer:</b> ______ packets"
+    ],
+    "input": [""],
+    "answer": ["9"]
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "A worker stores 36 items in one crate. If he has 299 items, how many crates are required?<br><b>Answer:</b> ______ crates"
+    ],
+    "input": [""],
+    "answer": ["9"]
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "A shuttle can take 15 spectators per trip. If 121 spectators need to reach the stadium, how many trips must the shuttle make?<br><b>Answer:</b> ______ trips"
+    ],
+    "input": [""],
+    "answer": ["9"]
+  }
+]
+
+
+      }
+  ]
+}
